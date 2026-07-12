@@ -1,0 +1,60 @@
+@model TrendRecordFormViewModel
+<div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+<input asp-for="TrendId" type="hidden" />
+
+<div class="row">
+    <div class="col-md-6 mb-3">
+        <label asp-for="KeywordId" class="form-label"></label>
+        <select asp-for="KeywordId" asp-items="Model.KeywordOptions" class="form-select">
+            <option value="">-- None --</option>
+        </select>
+        <span asp-validation-for="KeywordId" class="text-danger"></span>
+    </div>
+    <div class="col-md-6 mb-3">
+        <label asp-for="TopicId" class="form-label"></label>
+        <select asp-for="TopicId" asp-items="Model.TopicOptions" class="form-select">
+            <option value="">-- None --</option>
+        </select>
+        <span asp-validation-for="TopicId" class="text-danger"></span>
+    </div>
+</div>
+<div class="form-text mb-3">A trend record must be linked to at least a Keyword or a Topic.</div>
+
+<div class="row">
+    <div class="col-md-4 mb-3">
+        <label asp-for="RecordYear" class="form-label"></label>
+        <input asp-for="RecordYear" class="form-control" />
+        <span asp-validation-for="RecordYear" class="text-danger"></span>
+    </div>
+    <div class="col-md-4 mb-3">
+        <label asp-for="RecordMonth" class="form-label"></label>
+        <input asp-for="RecordMonth" class="form-control" placeholder="1-12" />
+        <span asp-validation-for="RecordMonth" class="text-danger"></span>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-4 mb-3">
+        <label asp-for="PaperCount" class="form-label"></label>
+        <input asp-for="PaperCount" class="form-control" />
+        <span asp-validation-for="PaperCount" class="text-danger"></span>
+    </div>
+    <div class="col-md-4 mb-3">
+        <label asp-for="CitationCount" class="form-label"></label>
+        <input asp-for="CitationCount" class="form-control" />
+        <span asp-validation-for="CitationCount" class="text-danger"></span>
+    </div>
+    <div class="col-md-4 mb-3">
+        <label asp-for="GrowthRate" class="form-label"></label>
+        <input asp-for="GrowthRate" class="form-control" />
+        <span asp-validation-for="GrowthRate" class="text-danger"></span>
+    </div>
+    <div class="col-md-4 mb-3">
+        <label asp-for="TrendScore" class="form-label"></label>
+        <input asp-for="TrendScore" class="form-control" />
+        <span asp-validation-for="TrendScore" class="text-danger"></span>
+    </div>
+</div>
+
+<button type="submit" class="btn btn-primary">Save</button>
+<a asp-action="Index" class="btn btn-outline-secondary">Cancel</a>

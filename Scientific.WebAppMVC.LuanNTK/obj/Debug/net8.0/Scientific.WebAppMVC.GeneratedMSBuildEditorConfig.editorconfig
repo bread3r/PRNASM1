@@ -1,0 +1,373 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Scientific.WebAppMVC
+build_property.RootNamespace = Scientific.WebAppMVC
+build_property.ProjectDir = D:\PRN212\Project_PRN222_ScientificJournal\SU26_PRN222_SE1936_ASM01_SE183365_MinhPV\Scientific.WebAppMVC\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\PRN212\Project_PRN222_ScientificJournal\SU26_PRN222_SE1936_ASM01_SE183365_MinhPV\Scientific.WebAppMVC
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Account/AccessDenied.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxBY2Nlc3NEZW5pZWQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Account/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Account/Profile.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxQcm9maWxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Account/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxSZWdpc3Rlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Admin/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Authors/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXV0aG9yc1xDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Authors/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXV0aG9yc1xEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Authors/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXV0aG9yc1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Authors/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXV0aG9yc1xFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Authors/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXV0aG9yc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Authors/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXV0aG9yc1xfRm9ybS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Bookmarks/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQm9va21hcmtzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Categories_MinhPV/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2F0ZWdvcmllc19NaW5oUFZcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Categories_MinhPV/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2F0ZWdvcmllc19NaW5oUFZcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Categories_MinhPV/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2F0ZWdvcmllc19NaW5oUFZcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Categories_MinhPV/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2F0ZWdvcmllc19NaW5oUFZcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Categories_MinhPV/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2F0ZWdvcmllc19NaW5oUFZcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Categories_MinhPV/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2F0ZWdvcmllc19NaW5oUFZcX0Zvcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Dashboard/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Following/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRm9sbG93aW5nXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Journals_MinhPVLegacy/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSm91cm5hbHNfTWluaFBWTGVnYWN5XENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Journals_MinhPVLegacy/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSm91cm5hbHNfTWluaFBWTGVnYWN5XERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Journals_MinhPVLegacy/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSm91cm5hbHNfTWluaFBWTGVnYWN5XERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Journals_MinhPVLegacy/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSm91cm5hbHNfTWluaFBWTGVnYWN5XEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Journals_MinhPVLegacy/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSm91cm5hbHNfTWluaFBWTGVnYWN5XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Journals_MinhPV/AssignCategories.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSm91cm5hbHNfTWluaFBWXEFzc2lnbkNhdGVnb3JpZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Journals_MinhPV/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSm91cm5hbHNfTWluaFBWXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Journals_MinhPV/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSm91cm5hbHNfTWluaFBWXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Journals_MinhPV/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSm91cm5hbHNfTWluaFBWXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Journals_MinhPV/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSm91cm5hbHNfTWluaFBWXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Journals_MinhPV/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSm91cm5hbHNfTWluaFBWXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Journals_MinhPV/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSm91cm5hbHNfTWluaFBWXF9Gb3JtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Keywords/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcS2V5d29yZHNcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Keywords/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcS2V5d29yZHNcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Keywords/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcS2V5d29yZHNcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Keywords/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcS2V5d29yZHNcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Keywords/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcS2V5d29yZHNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Keywords/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcS2V5d29yZHNcX0Zvcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Notifications/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTm90aWZpY2F0aW9uc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Papers/AssignAuthors.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFwZXJzXEFzc2lnbkF1dGhvcnMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Papers/AssignKeywords.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFwZXJzXEFzc2lnbktleXdvcmRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Papers/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFwZXJzXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Papers/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFwZXJzXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Papers/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFwZXJzXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Papers/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFwZXJzXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Papers/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFwZXJzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Papers/Search.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFwZXJzXFNlYXJjaC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Papers/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFwZXJzXF9Gb3JtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Publishers_MinhPV/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHVibGlzaGVyc19NaW5oUFZcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Publishers_MinhPV/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHVibGlzaGVyc19NaW5oUFZcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Publishers_MinhPV/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHVibGlzaGVyc19NaW5oUFZcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Publishers_MinhPV/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHVibGlzaGVyc19NaW5oUFZcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Publishers_MinhPV/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHVibGlzaGVyc19NaW5oUFZcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Publishers_MinhPV/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHVibGlzaGVyc19NaW5oUFZcX0Zvcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Roles/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUm9sZXNcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Roles/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUm9sZXNcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Roles/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUm9sZXNcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Roles/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUm9sZXNcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Roles/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUm9sZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Roles/_RoleForm.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUm9sZXNcX1JvbGVGb3JtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Shared/_AssignmentForm.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Bc3NpZ25tZW50Rm9ybS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Topics/AssignKeywords.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG9waWNzXEFzc2lnbktleXdvcmRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Topics/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG9waWNzXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Topics/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG9waWNzXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Topics/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG9waWNzXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Topics/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG9waWNzXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Topics/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG9waWNzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Topics/_Form.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG9waWNzXF9Gb3JtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Trends/Keyword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJlbmRzXEtleXdvcmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Trends/Topic.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJlbmRzXFRvcGljLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Trends/TrendingTopics.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJlbmRzXFRyZW5kaW5nVG9waWNzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Trends/_TrendDetail.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJlbmRzXF9UcmVuZERldGFpbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Users/AssignRoles.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlcnNcQXNzaWduUm9sZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Users/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlcnNcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Users/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlcnNcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Users/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlcnNcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Users/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlcnNcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Users/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlcnNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Users/_UserForm.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlcnNcX1VzZXJGb3JtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/PRN212/Project_PRN222_ScientificJournal/SU26_PRN222_SE1936_ASM01_SE183365_MinhPV/Scientific.WebAppMVC/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-kerf1f4c9n

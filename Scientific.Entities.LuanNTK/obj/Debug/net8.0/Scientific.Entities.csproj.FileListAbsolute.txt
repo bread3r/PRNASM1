@@ -1,0 +1,13 @@
+D:\PRN212\Project_PRN222_ScientificJournal\SU26_PRN222_SE1936_ASM01_SE183365_MinhPV\Scientific.Entities\bin\Debug\net8.0\Scientific.Entities.deps.json
+D:\PRN212\Project_PRN222_ScientificJournal\SU26_PRN222_SE1936_ASM01_SE183365_MinhPV\Scientific.Entities\bin\Debug\net8.0\Scientific.Entities.dll
+D:\PRN212\Project_PRN222_ScientificJournal\SU26_PRN222_SE1936_ASM01_SE183365_MinhPV\Scientific.Entities\bin\Debug\net8.0\Scientific.Entities.pdb
+D:\PRN212\Project_PRN222_ScientificJournal\SU26_PRN222_SE1936_ASM01_SE183365_MinhPV\Scientific.Entities\obj\Debug\net8.0\Scientific.Entities.csproj.AssemblyReference.cache
+D:\PRN212\Project_PRN222_ScientificJournal\SU26_PRN222_SE1936_ASM01_SE183365_MinhPV\Scientific.Entities\obj\Debug\net8.0\Scientific.Entities.GeneratedMSBuildEditorConfig.editorconfig
+D:\PRN212\Project_PRN222_ScientificJournal\SU26_PRN222_SE1936_ASM01_SE183365_MinhPV\Scientific.Entities\obj\Debug\net8.0\Scientific.Entities.AssemblyInfoInputs.cache
+D:\PRN212\Project_PRN222_ScientificJournal\SU26_PRN222_SE1936_ASM01_SE183365_MinhPV\Scientific.Entities\obj\Debug\net8.0\Scientific.Entities.AssemblyInfo.cs
+D:\PRN212\Project_PRN222_ScientificJournal\SU26_PRN222_SE1936_ASM01_SE183365_MinhPV\Scientific.Entities\obj\Debug\net8.0\Scientific.Entities.csproj.CoreCompileInputs.cache
+D:\PRN212\Project_PRN222_ScientificJournal\SU26_PRN222_SE1936_ASM01_SE183365_MinhPV\Scientific.Entities\obj\Debug\net8.0\Scientific.Entities.sourcelink.json
+D:\PRN212\Project_PRN222_ScientificJournal\SU26_PRN222_SE1936_ASM01_SE183365_MinhPV\Scientific.Entities\obj\Debug\net8.0\Scientific.Entities.dll
+D:\PRN212\Project_PRN222_ScientificJournal\SU26_PRN222_SE1936_ASM01_SE183365_MinhPV\Scientific.Entities\obj\Debug\net8.0\refint\Scientific.Entities.dll
+D:\PRN212\Project_PRN222_ScientificJournal\SU26_PRN222_SE1936_ASM01_SE183365_MinhPV\Scientific.Entities\obj\Debug\net8.0\Scientific.Entities.pdb
+D:\PRN212\Project_PRN222_ScientificJournal\SU26_PRN222_SE1936_ASM01_SE183365_MinhPV\Scientific.Entities\obj\Debug\net8.0\ref\Scientific.Entities.dll

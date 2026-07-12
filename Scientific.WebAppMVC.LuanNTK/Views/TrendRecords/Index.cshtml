@@ -1,0 +1,136 @@
+@model PaginatedList<TrendRecordLuanNtk>
+@{
+    ViewData["Title"] = "Trend Records";
+    var keywordId = Context.Request.Query["keywordId"].ToString();
+    var topicId = Context.Request.Query["topicId"].ToString();
+    int? year = ViewBag.Year;
+    int pageSize = ViewBag.PageSize;
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h1 class="h3 mb-0">Trend Records</h1>
+    <a asp-action="Create" class="btn btn-primary">Create Trend Record</a>
+</div>
+
+<div id="liveAlert" class="alert alert-info d-none d-flex justify-content-between align-items-center">
+    <span>Dữ liệu Trend Records vừa được cập nhật ở nơi khác.</span>
+    <button type="button" class="btn btn-sm btn-info" onclick="location.reload()">Tải lại</button>
+</div>
+
+@if (TempData["SuccessMessage"] is string s) { <div class="alert alert-success">@s</div> }
+@if (TempData["ErrorMessage"] is string e) { <div class="alert alert-danger">@e</div> }
+
+<form method="get" class="row g-2 mb-3">
+    <div class="col-md-3">
+        <label class="form-label">Keyword</label>
+        @Html.DropDownList("keywordId", (SelectList)ViewBag.KeywordId, "-- All Keywords --", new { @class = "form-select" })
+    </div>
+    <div class="col-md-3">
+        <label class="form-label">Topic</label>
+        @Html.DropDownList("topicId", (SelectList)ViewBag.TopicId, "-- All Topics --", new { @class = "form-select" })
+    </div>
+    <div class="col-md-2">
+        <label class="form-label">Year</label>
+        <input type="number" name="year" value="@year" class="form-control" placeholder="e.g. 2024" />
+    </div>
+    <div class="col-md-2 d-flex align-items-end">
+        <button class="btn btn-outline-primary w-100">Search</button>
+    </div>
+    <div class="col-md-2 d-flex align-items-end">
+        <a asp-action="Index" class="btn btn-outline-secondary w-100">Reset</a>
+    </div>
+</form>
+
+<table class="table table-hover align-middle">
+    <thead>
+        <tr>
+            <th>Keyword</th>
+            <th>Topic</th>
+            <th>Year</th>
+            <th>Month</th>
+            <th class="text-end">Papers</th>
+            <th class="text-end">Citations</th>
+            <th class="text-end">Growth</th>
+            <th class="text-end">Trend Score</th>
+            <th class="text-end">Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (!Model.Any())
+        {
+            <tr><td colspan="9" class="text-center text-muted">No trend records found.</td></tr>
+        }
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@(item.Keyword?.KeywordName ?? "-")</td>
+                <td>@(item.Topic?.TopicName ?? "-")</td>
+                <td>@item.RecordYear</td>
+                <td>@(item.RecordMonth?.ToString() ?? "-")</td>
+                <td class="text-end">@item.PaperCount</td>
+                <td class="text-end">@item.CitationCount</td>
+                <td class="text-end">@(item.GrowthRate?.ToString("0.##") ?? "-")</td>
+                <td class="text-end">@(item.TrendScore?.ToString("0.##") ?? "-")</td>
+                <td class="text-end">
+                    <a asp-action="Details" asp-route-id="@item.TrendId" class="btn btn-sm btn-outline-secondary">Details</a>
+                    <a asp-action="Edit" asp-route-id="@item.TrendId" class="btn btn-sm btn-outline-primary">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@item.TrendId" class="btn btn-sm btn-outline-danger">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<!-- Pagination -->
+<nav>
+    <ul class="pagination">
+        <li class="page-item @(Model.HasPreviousPage ? "" : "disabled")">
+            <a class="page-link" asp-action="Index"
+               asp-route-page="@(Model.PageIndex - 1)"
+               asp-route-pageSize="@pageSize"
+               asp-route-keywordId="@keywordId"
+               asp-route-topicId="@topicId"
+               asp-route-year="@year">Previous</a>
+        </li>
+        @for (var i = 1; i <= Model.TotalPages; i++)
+        {
+            <li class="page-item @(i == Model.PageIndex ? "active" : "")">
+                <a class="page-link" asp-action="Index"
+                   asp-route-page="@i"
+                   asp-route-pageSize="@pageSize"
+                   asp-route-keywordId="@keywordId"
+                   asp-route-topicId="@topicId"
+                   asp-route-year="@year">@i</a>
+            </li>
+        }
+        <li class="page-item @(Model.HasNextPage ? "" : "disabled")">
+            <a class="page-link" asp-action="Index"
+               asp-route-page="@(Model.PageIndex + 1)"
+               asp-route-pageSize="@pageSize"
+               asp-route-keywordId="@keywordId"
+               asp-route-topicId="@topicId"
+               asp-route-year="@year">Next</a>
+        </li>
+    </ul>
+</nav>
+<div class="text-muted small">
+    Page @Model.PageIndex / @(Model.TotalPages == 0 ? 1 : Model.TotalPages) &mdash; @Model.TotalCount record(s)
+</div>
+
+@section Scripts {
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/8.0.0/signalr.min.js"></script>
+    <script>
+        const connection = new signalR.HubConnectionBuilder()
+            .withUrl("/hubs/trend")
+            .withAutomaticReconnect()
+            .build();
+
+        connection.on("TrendRecordChanged", function (payload) {
+            document.getElementById("liveAlert").classList.remove("d-none");
+        });
+
+        connection.start().catch(function (err) {
+            console.error("SignalR connection error:", err.toString());
+        });
+    </script>
+}

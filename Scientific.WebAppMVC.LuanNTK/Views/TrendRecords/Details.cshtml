@@ -1,0 +1,30 @@
+@model TrendRecordLuanNtk
+@{ ViewData["Title"] = "Trend Record Detail"; }
+<h1 class="h3 mb-3">Trend Record #@Model.TrendId</h1>
+<dl class="row">
+    <dt class="col-sm-3">Keyword</dt>
+    <dd class="col-sm-9">@(Model.Keyword?.KeywordName ?? "N/A")</dd>
+
+    <dt class="col-sm-3">Topic</dt>
+    <dd class="col-sm-9">@(Model.Topic?.TopicName ?? "N/A")</dd>
+
+    <dt class="col-sm-3">Record year / month</dt>
+    <dd class="col-sm-9">@Model.RecordYear @(Model.RecordMonth.HasValue ? $"/ {Model.RecordMonth}" : "")</dd>
+
+    <dt class="col-sm-3">Paper count</dt>
+    <dd class="col-sm-9">@Model.PaperCount</dd>
+
+    <dt class="col-sm-3">Citation count</dt>
+    <dd class="col-sm-9">@Model.CitationCount</dd>
+
+    <dt class="col-sm-3">Growth rate</dt>
+    <dd class="col-sm-9">@(Model.GrowthRate?.ToString("0.##") ?? "N/A")</dd>
+
+    <dt class="col-sm-3">Trend score</dt>
+    <dd class="col-sm-9">@(Model.TrendScore?.ToString("0.##") ?? "N/A")</dd>
+
+    <dt class="col-sm-3">Created at</dt>
+    <dd class="col-sm-9">@Model.CreatedAt.ToString("g")</dd>
+</dl>
+<a asp-action="Edit" asp-route-id="@Model.TrendId" class="btn btn-outline-primary">Edit</a>
+<a asp-action="Index" class="btn btn-outline-secondary">Back to list</a>

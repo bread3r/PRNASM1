@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Scientific.Entities.LuanNTK/Scientific.Entities.LuanNTK.csproj" />
+  <Project Path="Scientific.Repositories.LuanNTK/Scientific.Repositories.LuanNTK.csproj" />
+  <Project Path="Scientific.Services.LuanNTK/Scientific.Services.LuanNTK.csproj" />
+  <Project Path="Scientific.WebAppMVC.LuanNTK/Scientific.WebAppMVC.LuanNTK.csproj" />
+</Solution>

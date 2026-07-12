@@ -1,0 +1,12 @@
+@model TrendRecordLuanNtk
+@{ ViewData["Title"] = "Delete Trend Record"; }
+<h1 class="h3 text-danger">Delete Trend Record</h1>
+<p>
+    Delete trend record for
+    <strong>@(Model.Keyword?.KeywordName ?? Model.Topic?.TopicName ?? "N/A")</strong>
+    (@Model.RecordYear)?
+</p>
+<form asp-action="Delete" asp-route-id="@Model.TrendId" method="post">
+    <button class="btn btn-danger">Delete</button>
+    <a asp-action="Index" class="btn btn-outline-secondary">Cancel</a>
+</form>
